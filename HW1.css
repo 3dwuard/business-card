@@ -1,0 +1,158 @@
+/* CSS variable for our color palette*/
+:root {
+    --primary-color: #2c3e50;
+    --secondary-color: black;
+    --light-color: #ecf0f1;
+    --shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    background-color:goldenrod;
+    color: #2c3e50;
+    line-height:  1.8;
+    padding: 20px;
+    min-height: 100vh;
+
+    /* Center everything using flexbox */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin: 0;
+}
+
+/* Business Card Styles */
+.business-card {
+    background-color: white;
+    border-radius: 15px;
+    padding: 30px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: var(--shadow);
+    border-top: 6px solid var(--secondary-color);
+    text-align: center;
+
+    /*flexbox for card layout */
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    /* Smoth hover effect */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.business-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Card Header with name and titlle */
+.card-header {
+    text-align: center;
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--light-color);
+}
+
+.name {
+    color: var(--primary-color);
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+}
+
+.title {
+    color: var(--secondary-color);
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+
+/* Contact information section */
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    transition: background-color 0.3s ease;
+}
+
+.contact-item:hover {
+    background-color: #f0f7ff;
+}
+
+/* Add font -awsome icons before email and phone */
+.contact-item .envelope::before {
+    content:"📧";
+    color: var(--secondary-color);
+    font-size: 1.2rem;
+    width: 25px;
+}
+
+.contact-item .phone::before {
+    content:"📱";
+    color: var(--secondary-color);
+    font-size: 1.2rem;
+    width: 25px;
+}
+
+.contact-item span {
+    font-size: 1.1rem;
+    color: var(--dark-color);
+}
+
+/* Card footer */
+.card-footer {
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border-top: 1px dashed var(--light-color);
+    font-style: italic;
+    color: #7f8c8d;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+}
+.card-footer span {
+    font-size: 1.1rem;
+    color: var(--dark-color);
+    font-weight: bold;
+}
+
+/* Logo Styles */
+.logo-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--secondary-color);
+}
